@@ -1,9 +1,9 @@
 #include <stdio.h>
 
 int main() {
-int a=10;
+int a=30;
 int b=15;
-int c=a+b;
+int c=a-b;
   printf("%d",c);
     return 0;
 }

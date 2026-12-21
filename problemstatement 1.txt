@@ -1,0 +1,16 @@
+#include <stdio.h>
+int main() {
+ int a;
+ int b;
+    printf("enter a number:");
+    scanf("%d", & a);
+    printf("enter b number:");
+    scanf("%d", & b);
+    if(a==b){
+        printf("number1 & number2 are equal");
+    }
+    else{
+        printf("number1 & number 2 are not equal");
+    } 
+    return 0;
+}
